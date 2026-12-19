@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320">
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#F1F6FF}
+    .label {font-family:'Courier New',monospace;font-weight:bold;font-size:24px;letter-spacing:1px;fill:#80AEFF}
+    .small {font-size:27px;fill:#B2C5DF}
+    @media (prefers-reduced-motion: no-preference) {
+      .enter {animation:rise .8s ease-out both}
+      .orbit {animation:turn 2.3s cubic-bezier(.17,.78,.37,1) both;transform-origin:702px 148px}
+      .draw {animation:trace 1.2s ease-out both}
+      @keyframes rise {from {opacity:0;transform:translateY(12px)}}
+      @keyframes turn {from {transform:rotate(-85deg)}}
+      @keyframes trace {from {stroke-dasharray:0 900} to {stroke-dasharray:900 900}}
+    }
+  </style>
+  <rect width="880" height="320" rx="24" fill="#0C1527"/>
+  <text x="40" y="54" class="label">@kando61</text>
+  <g class="enter">
+    <text x="34" y="166" font-size="123" font-weight="bold" letter-spacing="-7">kando<tspan fill="#80AEFF">.</tspan></text>
+    <text x="40" y="219" font-size="34">Web Application Developer</text>
+  </g>
+  <g class="orbit" fill="none" stroke="#80AEFF" stroke-width="2.3">
+    <g transform="rotate(-24 702 148)">
+      <circle cx="702" cy="148" r="110"/>
+      <ellipse cx="702" cy="148" rx="30" ry="110"/>
+      <ellipse cx="702" cy="148" rx="60" ry="110"/>
+      <ellipse cx="702" cy="148" rx="85" ry="110"/>
+      <ellipse cx="702" cy="148" rx="103" ry="110"/>
+      <path d="M592 148h220M702 38v220M606 94Q702 59 798 94M606 202Q702 237 798 202M595 122Q702 103 809 122M595 174Q702 193 809 174"/>
+    </g>
+    <ellipse cx="702" cy="148" rx="155" ry="43" transform="rotate(-32 702 148)" stroke="#83F0C9" stroke-width="4"/>
+    <circle cx="833" cy="66" r="10" fill="#83F0C9" stroke="none"/>
+  </g>
+  <path class="draw" d="M40 249H504" stroke="#253955" stroke-width="2"/>
+  <text x="40" y="291" class="small">AWS   ·   Terraform   ·   Python</text>
+</svg>

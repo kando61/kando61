@@ -1,16 +1,18 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="kando | Web Application Developer · AWS, Terraform, Python">
+</picture>
 
-<!--
-**kando61/kando61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/kando61/chelsea-calendar">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.svg">
+  <img src="assets/project-light.svg" width="100%" alt="Chelsea Calendar — Premier League fixtures for Apple Calendar. Python, GitHub Actions, iCal.">
+</picture>
+</a>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://qiita.com/kandu">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writing-dark.svg">
+  <img src="assets/writing-light.svg" width="100%" alt="Qiita — @kandu · AWS and web development notes">
+</picture>
+</a>
