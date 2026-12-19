@@ -10,9 +10,9 @@
 </picture>
 </a>
 
-<a href="https://qiita.com/kandu">
+<a href="https://qiita.com/kando61">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/writing-dark.svg">
-  <img src="assets/writing-light.svg" width="100%" alt="Qiita — @kandu · AWS and web development notes">
+  <img src="assets/writing-light.svg" width="100%" alt="Qiita — @kando61 · AWS and web development notes">
 </picture>
 </a>
